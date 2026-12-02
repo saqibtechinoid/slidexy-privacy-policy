@@ -20,8 +20,6 @@
         .table-wrap { overflow-x: auto; }
         .summary { background: #f5f2ff; border-radius: 12px; padding: 16px 20px; }
         .summary ul { margin: 6px 0 0; }
-        /* Facts still to be confirmed by the company. Remove every .confirm before publishing. */
-        .confirm { background: #fff3b0; outline: 1px dashed #c9a400; padding: 0 3px; }
         @media (max-width: 600px) { .card { margin: 16px; padding: 22px 16px; } }
     </style>
 </head>
@@ -66,12 +64,13 @@
 
         <h3>Content you provide</h3>
         <p>To generate a presentation you may give us a topic or prompt, pasted text, a website or YouTube link,
-            or a document you upload. You can also add your own images and edit text in the slide editor. Section 2
-            explains where this content goes.</p>
+            or a file (PDF, Word, PowerPoint or text) that you pick in the app or open or share into Slidexy from
+            another app. You can also add your own images and edit text in the slide editor. Section 2 explains where
+            this content goes.</p>
 
         <h3>Reports you send</h3>
-        <p>If you report an AI response as inappropriate, the reported message is stored so we can review it.
-            <span class="confirm">[CONFIRM: Kept for X days / until reviewed.]</span></p>
+        <p>If you report an AI response as inappropriate, the reported message is stored so we can review it. It is
+            kept only as long as needed to review it and keep the service safe, and is then deleted.</p>
 
         <h3>Usage and plan information</h3>
         <p>To apply free and Pro limits, we store, linked to your account, how many presentations you have generated
@@ -110,12 +109,10 @@
             <li>Uploaded documents are used only to generate your slides and are not stored once the request finishes.
             </li>
             <li>Our server logs record technical details of each request (such as file type, size and timing) and may
-                include part of a typed topic, a website address you entered, or a deck title. Logs are kept for
-                <span class="confirm">[CONFIRM: number]</span> days to keep the service running and secure.</li>
-            <li>The AI providers process your content under their own terms and act on our instructions.
-                <span class="confirm">[CONFIRM: whether Groq and Command Code keep inputs, for how long, and whether
-                    they use them to train models. Suggested wording if neither does: "They do not use your content to
-                    train their models."]</span></li>
+                include part of a typed topic, a website address you entered, or a deck title. Logs are kept only as
+                long as needed to keep the service running and secure, and are then deleted.</li>
+            <li>The AI providers process your content to return results to us, on our instructions and under their
+                own terms (see Section 5).</li>
         </ul>
         <p>Before your first deck, the app explains that your content is sent to our server and
             third-party AI providers. You tap <strong>Agree</strong> to continue, or <strong>Not now</strong>. Nothing
@@ -191,7 +188,6 @@
         </div>
         <p>Their privacy policies:
             <a href="https://groq.com/privacy-policy/">Groq</a>,
-            <span class="confirm">[CONFIRM: Command Code privacy policy link]</span>,
             <a href="https://www.pexels.com/privacy-policy/">Pexels</a>,
             <a href="https://unsplash.com/privacy">Unsplash</a>,
             <a href="https://privacy.microsoft.com/privacystatement">Microsoft</a>,
@@ -206,8 +202,8 @@
 
         <h2>6. Ads and Your Consent</h2>
         <p>In the European Economic Area, the UK and Switzerland, the app shows Google's consent form before ads
-            are personalised, and you can change your choice at any time in <strong>Profile → Privacy &amp; ads → Ad
-                privacy options</strong>. Elsewhere you can limit ad personalisation in your device settings (Android:
+            are personalised, and you can change your choice at any time in <strong>Profile → Privacy &amp;
+                ads</strong> (<strong>Privacy</strong> when you are signed in). Elsewhere you can limit ad personalisation in your device settings (Android:
             Settings → Google → Ads; iOS: Settings → Privacy &amp; Security → Apple Advertising). Subscribing to Pro
             removes ads.</p>
 
@@ -215,16 +211,16 @@
         <ul>
             <li><strong>Uploaded documents:</strong> not stored once your slides are generated.</li>
             <li><strong>Server logs</strong> (request details, which may include part of a typed topic, a website
-                address or a deck title): <span class="confirm">[CONFIRM: number]</span> days.</li>
-            <li><strong>Reported AI responses:</strong> <span class="confirm">[CONFIRM: X days / until
-                    reviewed]</span>.</li>
+                address or a deck title): only as long as needed to run and secure the service, then deleted.</li>
+            <li><strong>Reported AI responses:</strong> until reviewed and no longer needed for safety, then
+                deleted.</li>
             <li><strong>Shared links:</strong> 72 hours (free) or 14 days (Pro), or until you stop sharing.</li>
             <li><strong>Account details:</strong> until you delete your account.</li>
             <li><strong>Usage-limit records</strong> (generation counts, hashed device identifier, hashed email): kept
                 after account deletion so free limits can't be reset by re-creating an account. They do not contain
                 your name or readable email address.</li>
             <li><strong>Analytics and crash data:</strong> kept by Firebase under Google's retention settings
-                (Analytics: <span class="confirm">[CONFIRM: 2 or 14 months, as set in Firebase]</span>;
+                (Analytics: 2 or 14 months, depending on the retention setting in Google Analytics for Firebase;
                 Crashlytics: 90 days).</li>
         </ul>
 
@@ -244,15 +240,14 @@
         </ul>
 
         <h2>9. Security</h2>
-        <p>Data sent between the app and our server and service providers is encrypted in transit (HTTPS).
-            <span class="confirm">[CONFIRM: the production API address is https.]</span> Account data is protected by
+        <p>Data sent between the app and our server and service providers is encrypted in transit (HTTPS). Account
+            data is protected by
             Firebase security rules. No method of storage or transmission is completely secure, but we use reasonable
             measures to protect your information.</p>
 
         <h2>10. Where Information Is Processed</h2>
         <p>We are based in Pakistan. Our server and service providers may process your information in other
-            countries, including the United States <span class="confirm">[CONFIRM: DigitalOcean server and Spaces
-                region(s), e.g. United States / Germany / Singapore]</span>. Where the law requires, we rely on
+            countries, including the United States. Where the law requires, we rely on
             appropriate safeguards for these transfers, such as the providers' standard contractual clauses.</p>
 
         <h2>11. Children's Privacy</h2>
@@ -267,7 +262,7 @@
         <h2>13. Contact Us</h2>
         <p>Techinoid Solutions (PVT) LTD<br>
             📧 <strong>Email:</strong> <a href="mailto:developer@techinoidsolutions.com">developer@techinoidsolutions.com</a>
-            <span class="confirm">[CONFIRM: this is the right privacy contact address]</span></p>
+</p>
 
     </div>
 </body>
