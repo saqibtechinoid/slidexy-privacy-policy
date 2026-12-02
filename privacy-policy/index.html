@@ -69,12 +69,16 @@
             or a document you upload. You can also add your own images and edit text in the slide editor. Section 2
             explains where this content goes.</p>
 
+        <h3>Reports you send</h3>
+        <p>If you report an AI response as inappropriate, the reported message is stored so we can review it.
+            <span class="confirm">[CONFIRM: Kept for X days / until reviewed.]</span></p>
+
         <h3>Usage and plan information</h3>
-        <p>To apply free and Pro limits, we store, linked to your account: how many presentations you have generated
-            and when, your plan and subscription status, and a <strong>hashed device identifier</strong>. To stop
-            limits being reset by deleting and re-creating accounts, we also keep a usage record keyed by that hashed
-            device identifier and, if you signed in with email or Google, by a <strong>one-way hash of your email
-            address</strong>.</p>
+        <p>To apply free and Pro limits, we store, linked to your account, how many presentations you have generated
+            and when, and your plan and subscription status. To enforce free-plan limits and prevent abuse, we also
+            store a <strong>one-way hash of your device identifier</strong> and, if you signed in with email or Google,
+            of your <strong>email address</strong>, with usage counts. These records are kept after account deletion
+            (see Section 7).</p>
 
         <h3>Purchase information</h3>
         <p>If you subscribe to Pro, the payment is handled by Google Play or the Apple App Store. We never see your
@@ -104,21 +108,24 @@
                 (not your name or account details) to <strong>Pexels</strong>, <strong>Unsplash</strong> and
                 <strong>Bing</strong> image search.</li>
             <li>Uploaded documents are used only to generate your slides and are not stored once the request finishes.
-                Our server keeps technical logs (such as time, endpoint, response status and errors) for
-                <span class="confirm">[CONFIRM: number] days</span> to keep the service running and secure.</li>
+            </li>
+            <li>Our server logs record technical details of each request (such as file type, size and timing) and may
+                include part of a typed topic, a website address you entered, or a deck title. Logs are kept for
+                <span class="confirm">[CONFIRM: number]</span> days to keep the service running and secure.</li>
             <li>The AI providers process your content under their own terms and act on our instructions.
                 <span class="confirm">[CONFIRM: whether Groq and Command Code keep inputs, for how long, and whether
                     they use them to train models. Suggested wording if neither does: "They do not use your content to
                     train their models."]</span></li>
         </ul>
-        <p>Before content is first sent for AI processing, the app tells you that it will be sent to our server and
-            third-party AI providers. Please don't include sensitive personal information (for example health,
+        <p>Before your first deck, the app explains that your content is sent to our server and
+            third-party AI providers. You tap <strong>Agree</strong> to continue, or <strong>Not now</strong>. Nothing
+            is sent until you agree.</p>
+        <p>Please don't include sensitive personal information (for example health,
             financial or identity details about yourself or others) in your prompts or documents.</p>
         <p>AI-generated slides can be inaccurate or incomplete. Check them before relying on or sharing them.</p>
 
         <h2>3. Your Presentations and Shared Links</h2>
-        <p>Your presentations are saved on your device. <span class="confirm">[CONFIRM: we do not back up or sync your
-                decks to our servers.]</span> If you uninstall the app, decks you haven't exported may be lost.</p>
+        <p>Your presentations are saved on your device. We do not back up or sync your decks to our servers. If you uninstall the app, decks you haven't exported may be lost.</p>
         <p>If you choose <strong>Share link</strong>, the app creates images of your slides and uploads them, with the
             deck title, to our server, which stores them in <strong>DigitalOcean Spaces</strong>. Anyone with the link
             can view the slides. The link and its images are deleted automatically after <strong>72 hours</strong> on
@@ -166,8 +173,8 @@
                 <tr>
                     <td>Google Firebase (Authentication, Firestore, Analytics, Crashlytics, Cloud Messaging, Remote
                         Config)</td>
-                    <td>Account details, usage and plan data, app events, crash data, device information, push token
-                    </td>
+                    <td>Account details, usage and plan data, reported AI responses, app events, crash data, device
+                        information, push token</td>
                     <td>Sign-in, account storage, analytics, crash reports, notifications, app settings</td>
                 </tr>
                 <tr>
@@ -207,7 +214,10 @@
         <h2>7. How Long We Keep Information</h2>
         <ul>
             <li><strong>Uploaded documents:</strong> not stored once your slides are generated.</li>
-            <li><strong>Server logs:</strong> <span class="confirm">[CONFIRM: number] days</span>.</li>
+            <li><strong>Server logs</strong> (request details, which may include part of a typed topic, a website
+                address or a deck title): <span class="confirm">[CONFIRM: number]</span> days.</li>
+            <li><strong>Reported AI responses:</strong> <span class="confirm">[CONFIRM: X days / until
+                    reviewed]</span>.</li>
             <li><strong>Shared links:</strong> 72 hours (free) or 14 days (Pro), or until you stop sharing.</li>
             <li><strong>Account details:</strong> until you delete your account.</li>
             <li><strong>Usage-limit records</strong> (generation counts, hashed device identifier, hashed email): kept
