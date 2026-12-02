@@ -6,88 +6,258 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Slidexy - Privacy Policy</title>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body { margin: 0; font-family: 'Poppins', sans-serif; background: linear-gradient(135deg, #5C04FF, #11C1FF); color: #222; line-height: 1.6; }
+        .card { max-width: 900px; margin: 50px auto; background: #fff; border-radius: 16px; box-shadow: 0 4px 20px rgba(0,0,0,0.1); padding: 40px; }
+        h2 { color: #5C04FF; margin-top: 34px; }
+        h3 { color: #333; margin: 22px 0 6px; font-size: 17px; }
+        a { color: #0000EE; text-decoration: none; }
+        ul { margin-left: 20px; padding-left: 4px; }
+        li { margin-bottom: 6px; }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: 14px; }
+        th, td { border: 1px solid #e3e3e3; padding: 8px 10px; text-align: left; vertical-align: top; }
+        th { background: #f5f2ff; }
+        .table-wrap { overflow-x: auto; }
+        .summary { background: #f5f2ff; border-radius: 12px; padding: 16px 20px; }
+        .summary ul { margin: 6px 0 0; }
+        /* Facts still to be confirmed by the company. Remove every .confirm before publishing. */
+        .confirm { background: #fff3b0; outline: 1px dashed #c9a400; padding: 0 3px; }
+        @media (max-width: 600px) { .card { margin: 16px; padding: 22px 16px; } }
+    </style>
 </head>
 
-<body
-    style="margin:0; font-family:'Poppins', sans-serif; background:linear-gradient(135deg,#5C04FF,#11C1FF); color:#222;">
-    <div
-        style="max-width:900px; margin:50px auto; background:#fff; border-radius:16px; box-shadow:0 4px 20px rgba(0,0,0,0.1); padding:40px;">
+<body>
+    <div class="card">
 
         <!-- Logo -->
         <div style="text-align:center; margin-bottom:30px;">
             <img src="logo.png" alt="Slidexy Logo"
-                style="display:block; margin:0 auto 4px; width:280px; height:80px; border-radius:20px;">
-
+                style="display:block; margin:0 auto 4px; width:280px; max-width:100%; height:auto; border-radius:20px;">
             <p style="color:#777; font-size:14px;">Privacy Policy</p>
-            <p style="color:#999; font-size:13px;">Effective Date: February 9, 2026</p>
+            <p style="color:#999; font-size:13px;">Effective Date: December 2, 2026</p>
         </div>
 
-        <!-- Content -->
-        <p><strong>Techinoid Solutions (PVT) LTD</strong> built the <strong>Slidexy</strong> app.
-            We provide this Privacy Policy to explain how we collect, use, and protect information when you use our app.
-            By using Slidexy, you agree to the practices described in this policy.</p>
+        <p><strong>Techinoid Solutions (PVT) LTD</strong> ("we", "us") makes the <strong>Slidexy</strong> app for
+            Android and iOS. This Privacy Policy explains what information Slidexy collects, how it is used, who it is
+            shared with, how long it is kept, and the choices you have.</p>
 
-        <h2 style="color:#5C04FF; margin-top:30px;">1. Information Collection</h2>
+        <div class="summary">
+            <strong>In short</strong>
+            <ul>
+                <li>To create slides, the topic, text, links or documents you give us are sent to <strong>our
+                        server</strong> and then to an <strong>AI provider (Groq, with Command Code as a
+                        backup)</strong>. We don't keep uploaded files once your slides are made.</li>
+                <li>Your decks are saved on your device. If you share a deck as a link, images of its slides are stored
+                    online until the link expires: <strong>72 hours</strong> on the free plan, <strong>14 days</strong>
+                    on Pro.</li>
+                <li>We use Google Firebase (sign-in, account data, analytics, crash reports, notifications), Google
+                    AdMob (ads), and RevenueCat with Google Play or the App Store (subscriptions).</li>
+                <li>We don't sell your personal information. You can delete your account in the app.</li>
+            </ul>
+        </div>
 
-        <p><strong>No personal data collected or stored</strong><br>
-            We do not collect, store, or share any personally identifiable information such as your name, email address,
-            phone number, or device identifiers.</p>
+        <h2>1. Information We Collect</h2>
 
-        <p><strong>In-use processing only</strong><br>
-            Any text, prompts, or inputs you provide while generating slides are processed temporarily in real time to
-            create your results.
-            This information is not stored locally on your device or transmitted to any external server owned by us.</p>
+        <h3>Account information</h3>
+        <p>You can use Slidexy as a guest or sign in. If you sign in with <strong>Google</strong>, we receive your
+            name, email address and profile photo from Google. If you sign up with <strong>email and password</strong>,
+            we receive your email address (your password is handled by Firebase Authentication and is never visible to
+            us). Guest use creates an anonymous account with no name or email.</p>
 
-        <p><strong>Third-party services</strong><br>
-            Slidexy may use trusted third-party services such as <strong>Firebase</strong> for analytics, crash
-            reporting, and performance monitoring.
-            These services may collect limited, non-personal data as described in their respective privacy policies
-            (e.g., <a href="https://policies.google.com/privacy" style="color:#0000EE; text-decoration:none;">Google's
-                Privacy Policy</a> for Firebase).</p>
+        <h3>Content you provide</h3>
+        <p>To generate a presentation you may give us a topic or prompt, pasted text, a website or YouTube link,
+            or a document you upload. You can also add your own images and edit text in the slide editor. Section 2
+            explains where this content goes.</p>
 
-        <h2 style="color:#5C04FF; margin-top:30px;">2. How We Use Information</h2>
-        <ul style="margin-left:20px;">
-            <li>Improve app performance and reliability.</li>
-            <li>Enhance AI slide generation quality and accuracy.</li>
-            <li>Identify and fix technical issues or bugs.</li>
-            <li>Understand anonymous usage trends to make Slidexy better over time.</li>
+        <h3>Usage and plan information</h3>
+        <p>To apply free and Pro limits, we store, linked to your account: how many presentations you have generated
+            and when, your plan and subscription status, and a <strong>hashed device identifier</strong>. To stop
+            limits being reset by deleting and re-creating accounts, we also keep a usage record keyed by that hashed
+            device identifier and, if you signed in with email or Google, by a <strong>one-way hash of your email
+            address</strong>.</p>
+
+        <h3>Purchase information</h3>
+        <p>If you subscribe to Pro, the payment is handled by Google Play or the Apple App Store. We never see your
+            card or bank details. We and RevenueCat receive your purchase and subscription status (for example product,
+            start and expiry dates, and renewal or cancellation) so the app can unlock Pro features.</p>
+
+        <h3>Device, diagnostic and usage data</h3>
+        <p>Through Firebase we collect app-usage events (such as screens opened, features used, and how long requests
+            take), crash reports and performance data, together with device information such as model, operating
+            system version, app version, language and an app instance identifier. If you allow notifications, Firebase
+            Cloud Messaging assigns your device a push token.</p>
+
+        <h3>Advertising data</h3>
+        <p>Free users see ads served by Google AdMob. AdMob may collect your device's advertising identifier, IP
+            address, and information about ads shown and tapped, to deliver, measure and (where you allow it)
+            personalise ads. Pro subscribers do not see ads.</p>
+
+        <h2>2. How AI Slide Generation Works</h2>
+        <p>When you generate, rewrite or improve slides:</p>
+        <ul>
+            <li>Your request (prompt, text, link or document, plus settings such as language, tone, audience and slide
+                count) is sent over an encrypted connection to <strong>our server</strong>.</li>
+            <li>For a website or YouTube link, our server fetches that page's text or the video's transcript.</li>
+            <li>Our server sends the content to our AI provider, <strong>Groq</strong>, to write the slides. If Groq is
+                unavailable, the request is sent to <strong>Command Code</strong> instead.</li>
+            <li>To find pictures for your slides, our server sends short search terms taken from the slide content
+                (not your name or account details) to <strong>Pexels</strong>, <strong>Unsplash</strong> and
+                <strong>Bing</strong> image search.</li>
+            <li>Uploaded documents are used only to generate your slides and are not stored once the request finishes.
+                Our server keeps technical logs (such as time, endpoint, response status and errors) for
+                <span class="confirm">[CONFIRM: number] days</span> to keep the service running and secure.</li>
+            <li>The AI providers process your content under their own terms and act on our instructions.
+                <span class="confirm">[CONFIRM: whether Groq and Command Code keep inputs, for how long, and whether
+                    they use them to train models. Suggested wording if neither does: "They do not use your content to
+                    train their models."]</span></li>
         </ul>
+        <p>Before content is first sent for AI processing, the app tells you that it will be sent to our server and
+            third-party AI providers. Please don't include sensitive personal information (for example health,
+            financial or identity details about yourself or others) in your prompts or documents.</p>
+        <p>AI-generated slides can be inaccurate or incomplete. Check them before relying on or sharing them.</p>
 
-        <h2 style="color:#5C04FF; margin-top:30px;">3. Data Sharing</h2>
+        <h2>3. Your Presentations and Shared Links</h2>
+        <p>Your presentations are saved on your device. <span class="confirm">[CONFIRM: we do not back up or sync your
+                decks to our servers.]</span> If you uninstall the app, decks you haven't exported may be lost.</p>
+        <p>If you choose <strong>Share link</strong>, the app creates images of your slides and uploads them, with the
+            deck title, to our server, which stores them in <strong>DigitalOcean Spaces</strong>. Anyone with the link
+            can view the slides. The link and its images are deleted automatically after <strong>72 hours</strong> on
+            the free plan or <strong>14 days</strong> on Pro, or sooner if you tap <strong>Stop sharing</strong>.
+            Exporting to PDF or PowerPoint happens on your device and nothing is uploaded.</p>
 
-        <p><strong>No personal data shared</strong><br>
-            We do not sell, rent, or trade any personal information with anyone.</p>
-
-        <p><strong>Third-party analytics only</strong><br>
-            Limited anonymized data may be accessed by Firebase or similar services strictly for app functionality,
-            analytics, and crash diagnostics.</p>
-
-        <h2 style="color:#5C04FF; margin-top:30px;">4. Security</h2>
-        <p>We take reasonable and standard measures to ensure that all data processed by Slidexy remains secure and
-            confidential.
-            All AI processing occurs safely within the app or through verified third-party APIs, and no user-specific
-            data is permanently stored.</p>
-
-        <h2 style="color:#5C04FF; margin-top:30px;">5. Children's Privacy</h2>
-        <p>Slidexy is not designed for children under 13 years of age.
-            We do not knowingly collect or request personal data from minors.
-            If we become aware that such information has been provided, it will be promptly deleted.</p>
-
-        <h2 style="color:#5C04FF; margin-top:30px;">6. Generated Content Accuracy</h2>
-        <p>All slides generated by Slidexy are produced using artificial intelligence.
-            Generated results may not always perfectly reflect user input and should not be considered
-            as professional or factual advice.</p>
-
-        <h2 style="color:#5C04FF; margin-top:30px;">7. Changes to This Privacy Policy</h2>
-        <p>We may update this Privacy Policy periodically.
-            Any updates will be reflected with a new <strong>Effective Date</strong> at the top of this page.
-            We encourage you to review this policy from time to time to stay informed about how we protect your
+        <h2>4. How We Use Information</h2>
+        <ul>
+            <li>To create, edit and share your presentations.</li>
+            <li>To run your account, apply free and Pro limits, and prevent abuse of those limits.</li>
+            <li>To process subscriptions and restore purchases.</li>
+            <li>To show ads to free users and measure them.</li>
+            <li>To send notifications you have allowed.</li>
+            <li>To fix crashes and bugs, keep the service secure, and understand how features are used so we can
+                improve them.</li>
+        </ul>
+        <p>We do not use your prompts, documents or slides to train AI models, and we do not sell your personal
             information.</p>
 
-        <h2 style="color:#5C04FF; margin-top:30px;">8. Contact Us</h2>
-        <p>If you have any questions or concerns about this Privacy Policy, please contact us at:<br>
-            📧 <strong>Email:</strong> <a href="mailto:developer@techinoidsolutions.com"
-                style="color:#0000EE; text-decoration:none;">developer@techinoidsolutions.com</a></p>
+        <h2>5. Who We Share Information With</h2>
+        <p>We share information only with the service providers below, so they can provide their service to us, or
+            when the law requires it.</p>
+        <div class="table-wrap">
+            <table>
+                <tr>
+                    <th>Provider</th>
+                    <th>What it receives</th>
+                    <th>Why</th>
+                </tr>
+                <tr>
+                    <td>Groq; Command Code (backup)</td>
+                    <td>Your prompt, text, link content or document text, and generation settings</td>
+                    <td>Writing your slides</td>
+                </tr>
+                <tr>
+                    <td>Pexels, Unsplash, Microsoft Bing</td>
+                    <td>Image search terms taken from slide content</td>
+                    <td>Finding pictures for slides</td>
+                </tr>
+                <tr>
+                    <td>DigitalOcean (hosting and Spaces storage)</td>
+                    <td>Requests to our server; images of shared slides</td>
+                    <td>Running our server; hosting shared links</td>
+                </tr>
+                <tr>
+                    <td>Google Firebase (Authentication, Firestore, Analytics, Crashlytics, Cloud Messaging, Remote
+                        Config)</td>
+                    <td>Account details, usage and plan data, app events, crash data, device information, push token
+                    </td>
+                    <td>Sign-in, account storage, analytics, crash reports, notifications, app settings</td>
+                </tr>
+                <tr>
+                    <td>Google AdMob</td>
+                    <td>Advertising ID, IP address, device information, ad interactions</td>
+                    <td>Showing and measuring ads (free plan)</td>
+                </tr>
+                <tr>
+                    <td>RevenueCat; Google Play / Apple App Store</td>
+                    <td>Your account identifier, purchase and subscription status</td>
+                    <td>Processing and checking subscriptions</td>
+                </tr>
+            </table>
+        </div>
+        <p>Their privacy policies:
+            <a href="https://groq.com/privacy-policy/">Groq</a>,
+            <span class="confirm">[CONFIRM: Command Code privacy policy link]</span>,
+            <a href="https://www.pexels.com/privacy-policy/">Pexels</a>,
+            <a href="https://unsplash.com/privacy">Unsplash</a>,
+            <a href="https://privacy.microsoft.com/privacystatement">Microsoft</a>,
+            <a href="https://www.digitalocean.com/legal/privacy-policy">DigitalOcean</a>,
+            <a href="https://policies.google.com/privacy">Google</a>,
+            <a href="https://www.revenuecat.com/privacy">RevenueCat</a>,
+            <a href="https://www.apple.com/legal/privacy/">Apple</a>.
+        </p>
+        <p>We may also disclose information if required by law, to protect the rights and safety of our users or
+            others, or as part of a merger or sale of our business (in which case this policy would continue to apply).
+        </p>
+
+        <h2>6. Ads and Your Consent</h2>
+        <p>In the European Economic Area, the UK and Switzerland, the app shows Google's consent form before ads
+            are personalised, and you can change your choice at any time in <strong>Profile → Privacy &amp; ads → Ad
+                privacy options</strong>. Elsewhere you can limit ad personalisation in your device settings (Android:
+            Settings → Google → Ads; iOS: Settings → Privacy &amp; Security → Apple Advertising). Subscribing to Pro
+            removes ads.</p>
+
+        <h2>7. How Long We Keep Information</h2>
+        <ul>
+            <li><strong>Uploaded documents:</strong> not stored once your slides are generated.</li>
+            <li><strong>Server logs:</strong> <span class="confirm">[CONFIRM: number] days</span>.</li>
+            <li><strong>Shared links:</strong> 72 hours (free) or 14 days (Pro), or until you stop sharing.</li>
+            <li><strong>Account details:</strong> until you delete your account.</li>
+            <li><strong>Usage-limit records</strong> (generation counts, hashed device identifier, hashed email): kept
+                after account deletion so free limits can't be reset by re-creating an account. They do not contain
+                your name or readable email address.</li>
+            <li><strong>Analytics and crash data:</strong> kept by Firebase under Google's retention settings
+                (Analytics: <span class="confirm">[CONFIRM: 2 or 14 months, as set in Firebase]</span>;
+                Crashlytics: 90 days).</li>
+        </ul>
+
+        <h2>8. Your Choices and Rights</h2>
+        <ul>
+            <li><strong>Delete your account</strong> in the app: Profile → Delete account. This removes your sign-in
+                and erases your name, email address and photo from our records. The usage-limit records described in
+                Section 7 are kept. You can also ask us to delete your data by email (see Section 13).</li>
+            <li><strong>Subscriptions</strong> are cancelled in Google Play or App Store settings. Deleting your
+                account does not cancel a subscription.</li>
+            <li><strong>Notifications</strong> can be turned off in your device settings.</li>
+            <li><strong>Ads:</strong> see Section 6.</li>
+            <li>Depending on where you live (for example under the GDPR in Europe or the CCPA in California), you may
+                have the right to access, correct, delete or receive a copy of your personal information, to object to
+                or restrict its use, and to complain to your local data protection authority. To use these rights,
+                email us. We will reply within 30 days.</li>
+        </ul>
+
+        <h2>9. Security</h2>
+        <p>Data sent between the app and our server and service providers is encrypted in transit (HTTPS).
+            <span class="confirm">[CONFIRM: the production API address is https.]</span> Account data is protected by
+            Firebase security rules. No method of storage or transmission is completely secure, but we use reasonable
+            measures to protect your information.</p>
+
+        <h2>10. Where Information Is Processed</h2>
+        <p>We are based in Pakistan. Our server and service providers may process your information in other
+            countries, including the United States <span class="confirm">[CONFIRM: DigitalOcean server and Spaces
+                region(s), e.g. United States / Germany / Singapore]</span>. Where the law requires, we rely on
+            appropriate safeguards for these transfers, such as the providers' standard contractual clauses.</p>
+
+        <h2>11. Children's Privacy</h2>
+        <p>Slidexy is not intended for children under 13 (or the minimum age required in your country). We do not
+            knowingly collect personal information from children. If you believe a child has given us personal
+            information, contact us and we will delete it.</p>
+
+        <h2>12. Changes to This Policy</h2>
+        <p>We may update this policy, for example when we add features or change providers. We will post the new
+            version here with a new Effective Date.</p>
+
+        <h2>13. Contact Us</h2>
+        <p>Techinoid Solutions (PVT) LTD<br>
+            📧 <strong>Email:</strong> <a href="mailto:developer@techinoidsolutions.com">developer@techinoidsolutions.com</a>
+            <span class="confirm">[CONFIRM: this is the right privacy contact address]</span></p>
 
     </div>
 </body>
